@@ -5,7 +5,7 @@ Portfolio personal oscuro y minimalista, pensado para explorarlo haciendo scroll
 ## Contenido
 
 - Guillermo Ortega Gallardo — Desarrollador Java · Frontend · Backend · Bases de datos
-- Proyectos: Cines Aurora, Familia Tombsworn, TFG_GOG, PMDM Android, PSP Java, SGE, ADA Sistemas y energía solar
+- Proyectos (11): Moustache Barber Badajoz, Portfolio Principal (parallax), Portfolio Curved, Cines Aurora, Familia Tombsworn, TFG_GOG, PMDM Android, PSP Java, SGE, ADA Sistemas y energía solar, con enlace «Ver demo» a las demos publicadas
 - Servicios y trayectoria formativa
 - Contacto: guillecrb@gmail.com y perfil de GitHub
 

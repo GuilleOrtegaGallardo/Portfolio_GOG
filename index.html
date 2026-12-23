@@ -159,8 +159,9 @@ h2.big .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
   .project>button{grid-template-columns:38px 1fr 34px}
   .project .cat{display:none}
 }
-.project .detail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s cubic-bezier(.76,0,.24,1)}
-.project.open .detail{grid-template-rows:1fr}
+.project .detail{display:grid;grid-template-rows:0fr;visibility:hidden;
+  transition:grid-template-rows .55s cubic-bezier(.76,0,.24,1),visibility 0s .55s}
+.project.open .detail{grid-template-rows:1fr;visibility:visible;transition-delay:0s}
 .project .detail>div{overflow:hidden}
 .project .detail-in{display:grid;grid-template-columns:64px 1fr 1fr;gap:clamp(10px,2.5vw,34px);
   padding:6px 6px clamp(26px,4vh,44px)}
@@ -169,6 +170,13 @@ h2.big .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
 .tags{display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
 .tags li{list-style:none;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;
   text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:7px 13px}
+.demo-link{display:inline-flex;align-items:center;gap:10px;margin-top:20px;min-height:44px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  border:1px solid var(--ink);border-radius:999px;padding:11px 20px;
+  transition:background .3s,color .3s}
+.demo-link:hover{background:var(--ink);color:#000}
+.demo-link .arr{transition:transform .3s}
+.demo-link:hover .arr{transform:translate(2px,-2px)}
 @media(max-width:720px){.project .detail-in{grid-template-columns:1fr;padding-left:44px}}
 
 /* preview flotante */
@@ -189,6 +197,9 @@ h2.big .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
 .art.a6{background:conic-gradient(from 210deg at 60% 45%,#e6e6df,#222 40%,#777 65%,#111)}
 .art.a7{background:repeating-linear-gradient(0deg,#262626 0 2px,transparent 2px 20px),repeating-linear-gradient(90deg,#262626 0 2px,#0b0b0b 2px 20px)}
 .art.a8{background:radial-gradient(circle at 50% 120%,#f2f2ec 0 26%,#4a4a4a 27% 48%,#0e0e0e 49%)}
+.art.a9{background:repeating-linear-gradient(-45deg,#e8e8e2 0 16px,#141414 16px 32px,#5a5a5a 32px 48px,#0c0c0c 48px 64px)}
+.art.a10{background:radial-gradient(ellipse 90% 55% at 50% 115%,transparent 52%,#dcdcd4 53% 56%,transparent 57%),radial-gradient(ellipse 90% 55% at 50% 115%,transparent 66%,#4c4c4c 67% 70%,transparent 71%),#0d0d0d}
+.art.a11{background:linear-gradient(180deg,#333 0 22%,#161616 22% 45%,#555 45% 62%,#0d0d0d 62% 82%,#e6e6de 82%)}
 @media(pointer:coarse){#preview{display:none}}
 
 /* ---------- servicios (invertido) ---------- */
@@ -315,7 +326,7 @@ footer button.mono:hover{color:var(--ink)}
     <div class="hero-stats">
       <div><b>DAW</b><span>Titulado</span></div>
       <div><b>DAM</b><span>En curso</span></div>
-      <div><b>08</b><span>Proyectos</span></div>
+      <div><b>11</b><span>Proyectos</span></div>
       <div><b>Java</b><span>Especialidad</span></div>
     </div>
   </div>
@@ -343,33 +354,72 @@ footer button.mono:hover{color:var(--ink)}
     <div class="work-list" id="workList">
 
       <article class="project">
+        <button aria-expanded="false" data-art="a9" data-glyph="MB" data-cap="Moustache Barber — Reservas">
+          <span class="idx">/01</span><span class="name">Moustache Barber Badajoz</span>
+          <span class="cat">Web · Reservas</span><span class="plus">+</span>
+        </button>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
+          <div><p>Web con <b>reservas online</b> para una barbería de Badajoz: el cliente se registra, elige servicio, barbero, día y hora, y puede ver o cancelar sus citas. <b>Panel de administración</b> solo por invitación, hasta cinco admins, con agenda por barbero, bloqueo de horas y edición de servicios, precios y horarios.</p>
+          <a class="demo-link" href="https://guilleortegagallardo.github.io/moustache_barber/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a></div>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Reservas</li><li>Panel admin</li></ul>
+        </div></div></div>
+      </article>
+
+      <article class="project">
+        <button aria-expanded="false" data-art="a11" data-glyph="P·01" data-cap="Portfolio principal — Parallax">
+          <span class="idx">/02</span><span class="name">Portfolio Principal</span>
+          <span class="cat">Portfolio · Parallax</span><span class="plus">+</span>
+        </button>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
+          <div><p>Mi portfolio principal, con <b>efecto parallax</b> al hacer scroll: capas que se mueven a distinta velocidad para presentar perfil, asignaturas cursadas y proyectos con una navegación visual y fluida.</p>
+          <a class="demo-link" href="https://guilleortegagallardo.github.io/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a></div>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Parallax</li></ul>
+        </div></div></div>
+      </article>
+
+      <article class="project">
+        <button aria-expanded="false" data-art="a10" data-glyph="PC" data-cap="Portfolio Curved — Carrusel">
+          <span class="idx">/03</span><span class="name">Portfolio Curved</span>
+          <span class="cat">Portfolio · Carrusel</span><span class="plus">+</span>
+        </button>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
+          <div><p>Versión alternativa de mi portfolio con un <b>carrusel curvo</b> para recorrer los proyectos: las tarjetas se desplazan sobre una curva con animación suave, como una galería en movimiento.</p>
+          <a class="demo-link" href="https://guilleortegagallardo.github.io/portfolio_curved/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a></div>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Animación</li></ul>
+        </div></div></div>
+      </article>
+
+
+      <article class="project">
         <button aria-expanded="false" data-art="a8" data-glyph="CA" data-cap="Cines Aurora — Demo 3D">
-          <span class="idx">/01</span><span class="name">Cines Aurora</span>
+          <span class="idx">/04</span><span class="name">Cines Aurora</span>
           <span class="cat">Demo 3D · Web</span><span class="plus">+</span>
         </button>
-        <div class="detail"><div><div class="detail-in"><span></span>
-          <p>Demo interactiva de un cine con <b>salas en 3D</b>: sesiones por sala, plano de butacas con reservas en tiempo real, cuentas de cliente y <b>panel de administración</b> para gestionar películas, horarios y precios. Admin solo por invitación, con un máximo de dos cuentas.</p>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
+          <div><p>Demo interactiva de un cine con <b>salas en 3D</b>: sesiones por sala, plano de butacas con reservas en tiempo real, cuentas de cliente y <b>panel de administración</b> para gestionar películas, horarios y precios. Admin solo por invitación, con un máximo de dos cuentas.</p>
+          <a class="demo-link" href="https://guilleortegagallardo.github.io/cines-aurora/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a></div>
           <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Three.js</li><li>WebGL</li></ul>
         </div></div></div>
       </article>
 
       <article class="project">
         <button aria-expanded="false" data-art="a7" data-glyph="FT" data-cap="Familia Tombsworn — App">
-          <span class="idx">/02</span><span class="name">Familia Tombsworn</span>
+          <span class="idx">/05</span><span class="name">Familia Tombsworn</span>
           <span class="cat">App · Asistencia</span><span class="plus">+</span>
         </button>
-        <div class="detail"><div><div class="detail-in"><span></span>
-          <p>Aplicación de <b>asistencia a raids</b> para un grupo de juego: lista fija de miembros con la imagen de cada personaje, estado de asistencia por convocatoria y acceso protegido con contraseña de grupo.</p>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
+          <div><p>Aplicación de <b>asistencia a raids</b> para un grupo de juego: lista fija de miembros con la imagen de cada personaje, estado de asistencia por convocatoria y acceso protegido con contraseña de grupo.</p>
+          <a class="demo-link" href="https://guilleortegagallardo.github.io/familia-tombsworn/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a></div>
           <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>GitHub Pages</li></ul>
         </div></div></div>
       </article>
 
       <article class="project">
         <button aria-expanded="false" data-art="a5" data-glyph="TFG" data-cap="TFG_GOG — Gestión">
-          <span class="idx">/03</span><span class="name">TFG_GOG</span>
+          <span class="idx">/06</span><span class="name">TFG_GOG</span>
           <span class="cat">Proyecto final · DAW</span><span class="plus">+</span>
         </button>
-        <div class="detail"><div><div class="detail-in"><span></span>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
           <p>Aplicación de <b>gestión de laboratorio</b> desarrollada como proyecto final de DAW, con generación de <b>etiquetas con código de barras</b> para identificar y seguir las muestras de principio a fin.</p>
           <ul class="tags"><li>Java</li><li>Bases de datos</li><li>Código de barras</li></ul>
         </div></div></div>
@@ -377,10 +427,10 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a2" data-glyph="PM" data-cap="PMDM — Android">
-          <span class="idx">/04</span><span class="name">PMDM Android</span>
+          <span class="idx">/07</span><span class="name">PMDM Android</span>
           <span class="cat">Móvil · DAM</span><span class="plus">+</span>
         </button>
-        <div class="detail"><div><div class="detail-in"><span></span>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
           <p>Prácticas de <b>Programación Multimedia y Dispositivos Móviles</b>: aplicaciones Android con interfaces, navegación entre pantallas, multimedia y persistencia de datos, tema a tema.</p>
           <ul class="tags"><li>Android</li><li>Android Studio</li><li>Java</li></ul>
         </div></div></div>
@@ -388,10 +438,10 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a3" data-glyph="PSP" data-cap="PSP — Java">
-          <span class="idx">/05</span><span class="name">PSP Java</span>
+          <span class="idx">/08</span><span class="name">PSP Java</span>
           <span class="cat">Servicios y procesos</span><span class="plus">+</span>
         </button>
-        <div class="detail"><div><div class="detail-in"><span></span>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
           <p>Prácticas de <b>Programación de Servicios y Procesos</b> en Java: concurrencia con hilos, comunicación en red entre cliente y servidor y servicios que trabajan en segundo plano.</p>
           <ul class="tags"><li>Java</li><li>Concurrencia</li><li>Redes</li><li>Sockets</li></ul>
         </div></div></div>
@@ -399,10 +449,10 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a4" data-glyph="SGE" data-cap="SGE — Gestión empresarial">
-          <span class="idx">/06</span><span class="name">SGE</span>
+          <span class="idx">/09</span><span class="name">SGE</span>
           <span class="cat">Gestión empresarial</span><span class="plus">+</span>
         </button>
-        <div class="detail"><div><div class="detail-in"><span></span>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
           <p>Prácticas de <b>Sistemas de Gestión Empresarial</b>: modelado de procesos de negocio y trabajo con herramientas de gestión que conectan ventas, inventario y administración.</p>
           <ul class="tags"><li>ERP</li><li>Procesos</li><li>Gestión</li></ul>
         </div></div></div>
@@ -410,10 +460,10 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a1" data-glyph="ADA" data-cap="ADA Sistemas — Prácticas">
-          <span class="idx">/07</span><span class="name">ADA Sistemas</span>
+          <span class="idx">/10</span><span class="name">ADA Sistemas</span>
           <span class="cat">Prácticas · Empresa</span><span class="plus">+</span>
         </button>
-        <div class="detail"><div><div class="detail-in"><span></span>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
           <p>Prácticas en empresa durante DAW: <b>mejoras de frontend</b> sobre producto real y trabajo directo con <b>bases de datos</b>, en equipo y con código en producción.</p>
           <ul class="tags"><li>Frontend</li><li>Bases de datos</li><li>Equipo</li></ul>
         </div></div></div>
@@ -421,10 +471,10 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a6" data-glyph="SOL" data-cap="Energía solar — Diseño">
-          <span class="idx">/08</span><span class="name">Energía Solar</span>
+          <span class="idx">/11</span><span class="name">Energía Solar</span>
           <span class="cat">Eficiencia energética</span><span class="plus">+</span>
         </button>
-        <div class="detail"><div><div class="detail-in"><span></span>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
           <p>Diseño de <b>instalaciones solares térmicas y fotovoltaicas</b> y auditoría energética, con prácticas en Agenex. La base técnica que hoy aplico también al software: calcular antes de construir.</p>
           <ul class="tags"><li>Solar térmica</li><li>Fotovoltaica</li><li>Auditoría</li></ul>
         </div></div></div>
@@ -602,10 +652,12 @@ footer button.mono:hover{color:var(--ink)}
       projects.forEach(function(p){
         p.classList.remove("open");
         p.querySelector("button").setAttribute("aria-expanded","false");
+        p.querySelector(".detail").setAttribute("inert","");
       });
       if (!wasOpen) {
         proj.classList.add("open");
         btn.setAttribute("aria-expanded","true");
+        proj.querySelector(".detail").removeAttribute("inert");
       }
     });
   });
