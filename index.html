@@ -85,7 +85,7 @@ h1 .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
 h1 .reg{font-size:.16em;vertical-align:super;-webkit-text-stroke:0;color:var(--ink)}
 .hero-sub{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;
   margin-top:clamp(22px,4vh,44px);flex-wrap:wrap}
-.hero-role{font-size:clamp(19px,2.6vw,34px);font-weight:600;line-height:1.2;max-width:22ch}
+.hero-role{font-size:clamp(14px,2.4vw,30px);font-weight:600;line-height:1.2;white-space:nowrap;letter-spacing:-.01em}
 .hero-role em{font-style:normal;color:var(--mut)}
 .hero-desc{max-width:38ch;color:var(--mut);font-size:15px}
 .badge{mix-blend-mode:difference;color:#fff;position:absolute;right:var(--pad);top:19vh;width:clamp(96px,11vw,150px);aspect-ratio:1}
@@ -195,11 +195,14 @@ h2.big .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
 .art.a4{background:linear-gradient(135deg,#f0f0ea 0 38%,#161616 38% 62%,#565656 62%)}
 .art.a5{background:repeating-linear-gradient(90deg,#1e1e1e 0 3px,#0a0a0a 3px 26px)}
 .art.a6{background:conic-gradient(from 210deg at 60% 45%,#e6e6df,#222 40%,#777 65%,#111)}
-.art.a7{background:repeating-linear-gradient(0deg,#262626 0 2px,transparent 2px 20px),repeating-linear-gradient(90deg,#262626 0 2px,#0b0b0b 2px 20px)}
 .art.a8{background:radial-gradient(circle at 50% 120%,#f2f2ec 0 26%,#4a4a4a 27% 48%,#0e0e0e 49%)}
 .art.a9{background:repeating-linear-gradient(-45deg,#e8e8e2 0 16px,#141414 16px 32px,#5a5a5a 32px 48px,#0c0c0c 48px 64px)}
 .art.a10{background:radial-gradient(ellipse 90% 55% at 50% 115%,transparent 52%,#dcdcd4 53% 56%,transparent 57%),radial-gradient(ellipse 90% 55% at 50% 115%,transparent 66%,#4c4c4c 67% 70%,transparent 71%),#0d0d0d}
 .art.a11{background:linear-gradient(180deg,#333 0 22%,#161616 22% 45%,#555 45% 62%,#0d0d0d 62% 82%,#e6e6de 82%)}
+.art.a12{background:conic-gradient(from 20deg at 50% 55%,#e8e8e2 0 18%,#2a2a2a 18% 42%,#8a8a84 42% 58%,#141414 58% 82%,#d8d8d0 82%)}
+.art.a13{background:radial-gradient(ellipse 75% 42% at 50% 78%,#e6e6de 0 30%,#3d3d3d 31% 52%,transparent 53%),linear-gradient(180deg,#050505,#1c1c1c 70%,#0a0a0a)}
+.project .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.project .links .demo-link{margin-top:0}
 @media(pointer:coarse){#preview{display:none}}
 
 /* ---------- servicios (invertido) ---------- */
@@ -301,7 +304,7 @@ footer button.mono:hover{color:var(--ink)}
     <div class="hero-meta mono">
       <span><span class="dot"></span>Disponible para nuevos proyectos</span>
       <span>Portfolio — 02</span>
-      <span>Java · Frontend · Backend · BBDD</span>
+      <span>Java · PHP · Python · C# · SQL · Frontend · Backend</span>
     </div>
 
     <div class="badge" aria-hidden="true">
@@ -326,7 +329,7 @@ footer button.mono:hover{color:var(--ink)}
     <div class="hero-stats">
       <div><b>DAW</b><span>Titulado</span></div>
       <div><b>DAM</b><span>En curso</span></div>
-      <div><b>11</b><span>Proyectos</span></div>
+      <div><b>13</b><span>Proyectos</span></div>
       <div><b>Java</b><span>Especialidad</span></div>
     </div>
   </div>
@@ -402,9 +405,34 @@ footer button.mono:hover{color:var(--ink)}
         </div></div></div>
       </article>
 
+
+      <article class="project">
+        <button aria-expanded="false" data-art="a12" data-glyph="JB" data-cap="Batidos — Juice Bar">
+          <span class="idx">/05</span><span class="name">Batidos — Juice Bar</span>
+          <span class="cat">Web · Juice bar</span><span class="plus">+</span>
+        </button>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
+          <div><p>Web para <b>PULPA Juice Bar</b> con cuatro sabores: al elegir uno, su color inunda toda la página. Personalización de <b>tamaño, dulzor, hielo y extras</b> que se ven sobre la imagen del batido, con pedido y reserva de mesa.</p>
+          <div class="links"><a class="demo-link" href="https://guilleortegagallardo.github.io/batidos-juice-bar/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a><a class="demo-link" href="https://github.com/GuilleOrtegaGallardo/batidos-juice-bar" target="_blank" rel="noopener">Repositorio <span class="arr">↗</span></a></div></div>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Pedidos</li><li>Reservas</li></ul>
+        </div></div></div>
+      </article>
+
+      <article class="project">
+        <button aria-expanded="false" data-art="a13" data-glyph="RC" data-cap="Rediscover the Classics — Reveal">
+          <span class="idx">/06</span><span class="name">Rediscover the Classics</span>
+          <span class="cat">Web · Vídeo interactivo</span><span class="plus">+</span>
+        </button>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
+          <div><p>Página oscura de un <b>coche clásico</b> cubierto con una sábana en un garaje con luz LED. Al arrastrar el semicírculo <b>«DRAG TO REVEAL»</b> se reproduce el vídeo del destape y el coche aparece.</p>
+          <div class="links"><a class="demo-link" href="https://guilleortegagallardo.github.io/rediscover-the-classics/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a><a class="demo-link" href="https://github.com/GuilleOrtegaGallardo/rediscover-the-classics" target="_blank" rel="noopener">Repositorio <span class="arr">↗</span></a></div></div>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Vídeo</li><li>Interactivo</li></ul>
+        </div></div></div>
+      </article>
+
       <article class="project">
         <button aria-expanded="false" data-art="a5" data-glyph="TFG" data-cap="TFG_GOG — Gestión">
-          <span class="idx">/05</span><span class="name">TFG_GOG</span>
+          <span class="idx">/07</span><span class="name">TFG_GOG</span>
           <span class="cat">Proyecto final · DAW</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
@@ -415,7 +443,7 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a2" data-glyph="PM" data-cap="PMDM — Android">
-          <span class="idx">/06</span><span class="name">PMDM Android</span>
+          <span class="idx">/08</span><span class="name">PMDM Android</span>
           <span class="cat">Móvil · DAM</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
@@ -426,7 +454,7 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a3" data-glyph="PSP" data-cap="PSP — Java">
-          <span class="idx">/07</span><span class="name">PSP Java</span>
+          <span class="idx">/09</span><span class="name">PSP Java</span>
           <span class="cat">Servicios y procesos</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
@@ -437,7 +465,7 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a4" data-glyph="SGE" data-cap="SGE — Gestión empresarial">
-          <span class="idx">/08</span><span class="name">SGE</span>
+          <span class="idx">/10</span><span class="name">SGE</span>
           <span class="cat">Gestión empresarial</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
@@ -448,7 +476,7 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a1" data-glyph="ADA" data-cap="ADA Sistemas — Prácticas">
-          <span class="idx">/09</span><span class="name">ADA Sistemas</span>
+          <span class="idx">/11</span><span class="name">ADA Sistemas</span>
           <span class="cat">Prácticas · Empresa</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
@@ -459,11 +487,11 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a6" data-glyph="SOL" data-cap="Energía solar — Diseño">
-          <span class="idx">/10</span><span class="name">Energía Solar</span>
+          <span class="idx">/12</span><span class="name">Energía Solar</span>
           <span class="cat">Eficiencia energética</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
-          <p>Diseño de <b>instalaciones solares térmicas y fotovoltaicas</b> y auditoría energética, con prácticas en Agenex. La base técnica que hoy aplico al software: calcular antes de construir.</p>
+          <p>Diseño de <b>instalaciones solares térmicas y fotovoltaicas</b> y auditoría energética, con prácticas en Agenex. La base técnica que hoy aplico también al software: calcular antes de construir.</p>
           <ul class="tags"><li>Solar térmica</li><li>Fotovoltaica</li><li>Auditoría</li></ul>
         </div></div></div>
       </article>
