@@ -195,12 +195,11 @@ h2.big .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
 .art.a4{background:linear-gradient(135deg,#f0f0ea 0 38%,#161616 38% 62%,#565656 62%)}
 .art.a5{background:repeating-linear-gradient(90deg,#1e1e1e 0 3px,#0a0a0a 3px 26px)}
 .art.a6{background:conic-gradient(from 210deg at 60% 45%,#e6e6df,#222 40%,#777 65%,#111)}
+.art.a7{background:repeating-linear-gradient(0deg,#e8e8e2 0 6px,#111 6px 20px)}
 .art.a8{background:radial-gradient(circle at 50% 120%,#f2f2ec 0 26%,#4a4a4a 27% 48%,#0e0e0e 49%)}
 .art.a9{background:repeating-linear-gradient(-45deg,#e8e8e2 0 16px,#141414 16px 32px,#5a5a5a 32px 48px,#0c0c0c 48px 64px)}
 .art.a10{background:radial-gradient(ellipse 90% 55% at 50% 115%,transparent 52%,#dcdcd4 53% 56%,transparent 57%),radial-gradient(ellipse 90% 55% at 50% 115%,transparent 66%,#4c4c4c 67% 70%,transparent 71%),#0d0d0d}
 .art.a11{background:linear-gradient(180deg,#333 0 22%,#161616 22% 45%,#555 45% 62%,#0d0d0d 62% 82%,#e6e6de 82%)}
-.art.a12{background:conic-gradient(from 20deg at 50% 55%,#e8e8e2 0 18%,#2a2a2a 18% 42%,#8a8a84 42% 58%,#141414 58% 82%,#d8d8d0 82%)}
-.art.a13{background:radial-gradient(ellipse 75% 42% at 50% 78%,#e6e6de 0 30%,#3d3d3d 31% 52%,transparent 53%),linear-gradient(180deg,#050505,#1c1c1c 70%,#0a0a0a)}
 .project .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .project .links .demo-link{margin-top:0}
 @media(pointer:coarse){#preview{display:none}}
@@ -329,7 +328,7 @@ footer button.mono:hover{color:var(--ink)}
     <div class="hero-stats">
       <div><b>DAW</b><span>Titulado</span></div>
       <div><b>DAM</b><span>En curso</span></div>
-      <div><b>13</b><span>Proyectos</span></div>
+      <div><b>8</b><span>Proyectos</span></div>
       <div><b>Java</b><span>Especialidad</span></div>
     </div>
   </div>
@@ -341,7 +340,7 @@ footer button.mono:hover{color:var(--ink)}
   <!-- MANIFIESTO -->
   <section class="manifiesto" id="sobre-mi">
     <div class="sec-head mono reveal"><span>( 01 ) — Sobre mí</span><span>Perfil</span></div>
-    <p class="statement" id="statement">Desarrollo de software claro y funcional. Código mantenible y soluciones que funcionan.</p>
+    <p class="statement" id="statement">Formado en desarrollo web y multiplataforma, con base técnica en energía.</p>
     <div class="cols">
       <p class="reveal">Soy <b>Guillermo Ortega Gallardo</b>, desarrollador con titulación en <b>Desarrollo de Aplicaciones Web</b> y actualmente cursando <b>Desarrollo de Aplicaciones Multiplataforma</b>. Especializado en Java, frontend y bases de datos, con experiencia en desarrollo backend.</p>
       <p class="reveal d1">Cuento con formación y experiencia en energía: grado superior en <b>Eficiencia Energética y Energía Solar Térmica</b>, con experiencia en auditoría energética y diseño de instalaciones. Esa base técnica me aporta una forma de trabajar muy práctica: analizar, organizar y construir soluciones que resuelven problemas reales.</p>
@@ -358,7 +357,7 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a9" data-glyph="MB" data-cap="Moustache Barber — Reservas">
-          <span class="idx">/01</span><span class="name">Moustache Barber Badajoz</span>
+          <span class="idx">/01</span><span class="name">Moustache Barber</span>
           <span class="cat">Web · Reservas</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
@@ -369,8 +368,20 @@ footer button.mono:hover{color:var(--ink)}
       </article>
 
       <article class="project">
+        <button aria-expanded="false" data-art="a8" data-glyph="CA" data-cap="Cines Aurora — Demo 3D">
+          <span class="idx">/02</span><span class="name">Cines Aurora</span>
+          <span class="cat">Demo 3D · Web</span><span class="plus">+</span>
+        </button>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
+          <div><p>Demo interactiva de un cine con <b>salas en 3D</b>: sesiones por sala, plano de butacas con reservas en tiempo real, cuentas de cliente y <b>panel de administración</b> para gestionar películas, horarios y precios. Admin solo por invitación, con un máximo de dos cuentas.</p>
+          <a class="demo-link" href="https://guilleortegagallardo.github.io/cines-aurora/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a></div>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Three.js</li><li>WebGL</li></ul>
+        </div></div></div>
+      </article>
+
+      <article class="project">
         <button aria-expanded="false" data-art="a11" data-glyph="P·01" data-cap="Portfolio principal — Parallax">
-          <span class="idx">/02</span><span class="name">Portfolio Principal</span>
+          <span class="idx">/03</span><span class="name">Portfolio Principal</span>
           <span class="cat">Portfolio · Parallax</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
@@ -381,8 +392,20 @@ footer button.mono:hover{color:var(--ink)}
       </article>
 
       <article class="project">
+        <button aria-expanded="false" data-art="a7" data-glyph="P·02" data-cap="Portfolio 02 — Tipografía">
+          <span class="idx">/04</span><span class="name">Portfolio 02</span>
+          <span class="cat">Portfolio · Tipografía</span><span class="plus">+</span>
+        </button>
+        <div class="detail" inert><div><div class="detail-in"><span></span>
+          <div><p>Segunda versión de mi portfolio, la que estás viendo: <b>tipografía grande</b> en blanco y negro, lista de proyectos desplegable con vista previa al pasar el ratón y animaciones al hacer scroll.</p>
+          <a class="demo-link" href="https://guilleortegagallardo.github.io/portfolio_final/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a></div>
+          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Animación</li></ul>
+        </div></div></div>
+      </article>
+
+      <article class="project">
         <button aria-expanded="false" data-art="a10" data-glyph="PC" data-cap="Portfolio Curved — Carrusel">
-          <span class="idx">/03</span><span class="name">Portfolio Curved</span>
+          <span class="idx">/05</span><span class="name">Portfolio Curved</span>
           <span class="cat">Portfolio · Carrusel</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
@@ -392,47 +415,9 @@ footer button.mono:hover{color:var(--ink)}
         </div></div></div>
       </article>
 
-
-      <article class="project">
-        <button aria-expanded="false" data-art="a8" data-glyph="CA" data-cap="Cines Aurora — Demo 3D">
-          <span class="idx">/04</span><span class="name">Cines Aurora</span>
-          <span class="cat">Demo 3D · Web</span><span class="plus">+</span>
-        </button>
-        <div class="detail" inert><div><div class="detail-in"><span></span>
-          <div><p>Demo interactiva de un cine con <b>salas en 3D</b>: sesiones por sala, plano de butacas con reservas en tiempo real, cuentas de cliente y <b>panel de administración</b> para gestionar películas, horarios y precios. Admin solo por invitación, con un máximo de dos cuentas.</p>
-          <a class="demo-link" href="https://guilleortegagallardo.github.io/cines-aurora/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a></div>
-          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Three.js</li><li>WebGL</li></ul>
-        </div></div></div>
-      </article>
-
-
-      <article class="project">
-        <button aria-expanded="false" data-art="a12" data-glyph="JB" data-cap="Batidos — Juice Bar">
-          <span class="idx">/05</span><span class="name">Batidos — Juice Bar</span>
-          <span class="cat">Web · Juice bar</span><span class="plus">+</span>
-        </button>
-        <div class="detail" inert><div><div class="detail-in"><span></span>
-          <div><p>Web para <b>PULPA Juice Bar</b> con cuatro sabores: al elegir uno, su color inunda toda la página. Personalización de <b>tamaño, dulzor, hielo y extras</b> que se ven sobre la imagen del batido, con pedido y reserva de mesa.</p>
-          <div class="links"><a class="demo-link" href="https://guilleortegagallardo.github.io/batidos-juice-bar/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a><a class="demo-link" href="https://github.com/GuilleOrtegaGallardo/batidos-juice-bar" target="_blank" rel="noopener">Repositorio <span class="arr">↗</span></a></div></div>
-          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Pedidos</li><li>Reservas</li></ul>
-        </div></div></div>
-      </article>
-
-      <article class="project">
-        <button aria-expanded="false" data-art="a13" data-glyph="RC" data-cap="Rediscover the Classics — Reveal">
-          <span class="idx">/06</span><span class="name">Rediscover the Classics</span>
-          <span class="cat">Web · Vídeo interactivo</span><span class="plus">+</span>
-        </button>
-        <div class="detail" inert><div><div class="detail-in"><span></span>
-          <div><p>Página oscura de un <b>coche clásico</b> cubierto con una sábana en un garaje con luz LED. Al arrastrar el semicírculo <b>«DRAG TO REVEAL»</b> se reproduce el vídeo del destape y el coche aparece.</p>
-          <div class="links"><a class="demo-link" href="https://guilleortegagallardo.github.io/rediscover-the-classics/" target="_blank" rel="noopener">Ver demo <span class="arr">↗</span></a><a class="demo-link" href="https://github.com/GuilleOrtegaGallardo/rediscover-the-classics" target="_blank" rel="noopener">Repositorio <span class="arr">↗</span></a></div></div>
-          <ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Vídeo</li><li>Interactivo</li></ul>
-        </div></div></div>
-      </article>
-
       <article class="project">
         <button aria-expanded="false" data-art="a5" data-glyph="TFG" data-cap="TFG_GOG — Gestión">
-          <span class="idx">/07</span><span class="name">TFG_GOG</span>
+          <span class="idx">/06</span><span class="name">TFG_GOG</span>
           <span class="cat">Proyecto final · DAW</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
@@ -443,7 +428,7 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a2" data-glyph="PM" data-cap="PMDM — Android">
-          <span class="idx">/08</span><span class="name">PMDM Android</span>
+          <span class="idx">/07</span><span class="name">DAM-PMDM-Android</span>
           <span class="cat">Móvil · DAM</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
@@ -454,45 +439,12 @@ footer button.mono:hover{color:var(--ink)}
 
       <article class="project">
         <button aria-expanded="false" data-art="a3" data-glyph="PSP" data-cap="PSP — Java">
-          <span class="idx">/09</span><span class="name">PSP Java</span>
+          <span class="idx">/08</span><span class="name">DAM-PSP-Java</span>
           <span class="cat">Servicios y procesos</span><span class="plus">+</span>
         </button>
         <div class="detail" inert><div><div class="detail-in"><span></span>
           <p>Prácticas de <b>Programación de Servicios y Procesos</b> en Java: concurrencia con hilos, comunicación en red entre cliente y servidor y servicios que trabajan en segundo plano.</p>
           <ul class="tags"><li>Java</li><li>Concurrencia</li><li>Redes</li><li>Sockets</li></ul>
-        </div></div></div>
-      </article>
-
-      <article class="project">
-        <button aria-expanded="false" data-art="a4" data-glyph="SGE" data-cap="SGE — Gestión empresarial">
-          <span class="idx">/10</span><span class="name">SGE</span>
-          <span class="cat">Gestión empresarial</span><span class="plus">+</span>
-        </button>
-        <div class="detail" inert><div><div class="detail-in"><span></span>
-          <p>Prácticas de <b>Sistemas de Gestión Empresarial</b>: modelado de procesos de negocio y trabajo con herramientas de gestión que conectan ventas, inventario y administración.</p>
-          <ul class="tags"><li>ERP</li><li>Procesos</li><li>Gestión</li></ul>
-        </div></div></div>
-      </article>
-
-      <article class="project">
-        <button aria-expanded="false" data-art="a1" data-glyph="ADA" data-cap="ADA Sistemas — Prácticas">
-          <span class="idx">/11</span><span class="name">ADA Sistemas</span>
-          <span class="cat">Prácticas · Empresa</span><span class="plus">+</span>
-        </button>
-        <div class="detail" inert><div><div class="detail-in"><span></span>
-          <p>Prácticas en empresa durante DAW: <b>mejoras de frontend</b> sobre producto real y trabajo directo con <b>bases de datos</b>, en equipo y con código en producción.</p>
-          <ul class="tags"><li>Frontend</li><li>Bases de datos</li><li>Equipo</li></ul>
-        </div></div></div>
-      </article>
-
-      <article class="project">
-        <button aria-expanded="false" data-art="a6" data-glyph="SOL" data-cap="Energía solar — Diseño">
-          <span class="idx">/12</span><span class="name">Energía Solar</span>
-          <span class="cat">Eficiencia energética</span><span class="plus">+</span>
-        </button>
-        <div class="detail" inert><div><div class="detail-in"><span></span>
-          <p>Diseño de <b>instalaciones solares térmicas y fotovoltaicas</b> y auditoría energética, con prácticas en Agenex. La base técnica que hoy aplico también al software: calcular antes de construir.</p>
-          <ul class="tags"><li>Solar térmica</li><li>Fotovoltaica</li><li>Auditoría</li></ul>
         </div></div></div>
       </article>
 
